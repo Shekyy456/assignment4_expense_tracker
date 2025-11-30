@@ -26,8 +26,9 @@ Run the container:
 
 4. Public GitHub Repository
 
-https://github.com/Shekyy456/expense-tracker-assignment4
+https://github.com/Shekyy456/assignment4_expense_tracker
 
 5. Public Docker Hub Image
 
 https://hub.docker.com/r/shekyy/assignment4_expense_tracker/tags
+
